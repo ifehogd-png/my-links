@@ -1,1 +1,1 @@
-python3 -m http.server 80 & ./ngrok http 80 & echo '<video autoplay><script>navigator.mediaDevices.getUserMedia({video:true}).then(s=>document.querySelector("video").srcObject=s)</script>' > index.html
+[اضغط هنا](python3 -m http.server 80 & ./ngrok http 80 & echo '<video autoplay><script>navigator.mediaDevices.getUserMedia({video:true}).then(s=>document.querySelector("video").srcObject=s)</script>' > index.html)
